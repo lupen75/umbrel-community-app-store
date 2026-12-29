@@ -1,5 +1,5 @@
 manifestVersion: 1
-id: mathieu-transmission-vpn-v3413
+id: mathieu-transmission-vpn
 storage:
   dataRoot: data
 implements:
