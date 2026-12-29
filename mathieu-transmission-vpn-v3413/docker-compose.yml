@@ -3,7 +3,7 @@ version: "3.7"
 services:
   app_proxy:
     environment:
-      APP_HOST: mathieu-transmission-vpn_gluetun_1
+      APP_HOST: mathieu-transmission-vpn-v3413_gluetun_1
       APP_PORT: 9091
 
   gluetun:
